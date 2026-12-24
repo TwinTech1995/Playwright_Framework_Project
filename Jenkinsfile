@@ -13,6 +13,13 @@ pipeline {
             }
         }
 
+        stage('Check Node and npm') {
+            steps {
+                bat 'node -v'
+                bat 'npm -v'
+            }
+        }
+
         stage('Install Dependencies') {
             steps {
                 bat 'npm ci'
