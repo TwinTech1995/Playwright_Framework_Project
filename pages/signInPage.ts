@@ -1,3 +1,4 @@
+
 import {Page,Locator} from '@playwright/test'
 import {TEST_DATA} from '../data/testData'
  export class SignInPage
@@ -149,4 +150,7 @@ import {TEST_DATA} from '../data/testData'
         await this.emailaddressField.fill(TEST_DATA.user.correctemail);
         await this.signupbutton.click();
      }
+
+
+
  }

@@ -1,3 +1,4 @@
+
 import {Page,Locator} from '@playwright/test'
 import {TEST_DATA} from '../data/testData'
 
@@ -54,4 +55,5 @@ export class ContactUsPage
     {
         await this.homebutton.click();
     }
+
 }

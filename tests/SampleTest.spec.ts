@@ -1,3 +1,4 @@
+
 import {test, expect} from '../fixture/pageObjectFixture'
 import {TEST_DATA} from '../data/testData'
 import {SignInPage} from '../pages/SignInPage'
@@ -308,4 +309,6 @@ test("Verify Scroll Up using Arrow button and Scroll Down functionality", async 
   await expect(page.getByText(TEST_DATA.text.text17).first()).toBeVisible();
   await page.waitForTimeout(5000);
 });
+
+
 

@@ -1,3 +1,5 @@
+
+
 import {Page,Locator,expect} from '@playwright/test'
 import {TEST_DATA} from '../data/testData'
 
@@ -59,4 +61,6 @@ export class CartPage
         await this.cross1.click();
         await this.cross2.click();
     }
+
 }
+

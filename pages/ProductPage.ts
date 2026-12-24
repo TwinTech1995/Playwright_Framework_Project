@@ -1,3 +1,4 @@
+
 import {Page,Locator} from '@playwright/test'
 import {TEST_DATA} from '../data/testData'
 
@@ -106,5 +107,7 @@ export class ProductPage
     {
         await this.tshirtsLink.click();
     }
+
+
 
 }
