@@ -7,7 +7,7 @@ pipeline {
     }
 
     stages {
-        stage('Checkout') {
+        stage('Checkout the repo') {
             steps {
                 checkout scm
             }
